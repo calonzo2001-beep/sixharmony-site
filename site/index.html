@@ -205,8 +205,9 @@ footer .w{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-betwee
 <div class="detail" id="detail" hidden></div>
 </div></section>
 
-<section id="watch"><div class="w"><div class="eyebrow mono rv">See what we build</div><h2 class="rv">Two minutes, every service. <span>What each one does, and why it pays.</span></h2>
-<div class="vid rv"><video controls playsinline preload="none" poster="media/six-harmony-services-poster.jpg"><source src="media/six-harmony-services.mp4" type="video/mp4"></video></div>
+<section id="watch"><div class="w"><div class="eyebrow mono rv">See what we build</div><h2 class="rv">Every service, in about two minutes. <span>What each one does, and why it pays.</span></h2>
+<div class="ntabs rv" role="tablist" aria-label="Video"><button type="button" class="ntab vt on" data-v="0">Industrial and commercial services</button><button type="button" class="ntab vt" data-v="1">Supply and distribution</button></div>
+<div class="vid rv" data-v="0"><video controls playsinline preload="none" poster="media/six-harmony-industrial-poster.jpg"><source src="media/six-harmony-industrial.mp4" type="video/mp4"></video></div><div class="vid rv" data-v="1" hidden><video controls playsinline preload="none" poster="media/six-harmony-distribution-poster.jpg"><source src="media/six-harmony-distribution.mp4" type="video/mp4"></video></div>
 <p class="vidn mono rv">All screens show sample data.</p></div></section>
 
 <section id="how"><div class="w"><div class="eyebrow mono rv">How it works</div><h2 class="rv">Two calls. Then a number. <span>You decide with everything in front of you.</span></h2>
@@ -298,7 +299,9 @@ function openD(i){if(open===i){closeD();return}open=i;var f=F[cur][i],li='';f.l.
  det.hidden=false;det.querySelector('.x').addEventListener('click',closeD);
  var sel=null;[].forEach.call(trk.children,function(c){var on=+c.getAttribute('data-i')===i;c.classList.toggle('on',on);if(on&&!sel&&c.offsetLeft>=board.scrollLeft-40)sel=c});if(sel){pos=Math.max(0,sel.offsetLeft-Math.min(60,board.clientWidth*.08));board.scrollLeft=pos}
  var r=det.getBoundingClientRect();if(r.top>innerHeight*.72)scrollBy({top:r.top-innerHeight*.45,behavior:reduce?'auto':'smooth'})}
-function setN(n){cur=+n;closeD();var h='',k;for(k=0;k<2;k++)F[cur].forEach(function(f,i){h+=card(f,i,k)});trk.innerHTML=h;pos=0;board.scrollLeft=0}
+function setV(n){document.querySelectorAll('.vt').forEach(function(b){b.classList.toggle('on',+b.getAttribute('data-v')===+n)});document.querySelectorAll('.vid[data-v]').forEach(function(d){var on=+d.getAttribute('data-v')===+n;if(!on){var v=d.querySelector('video');if(v)v.pause()}d.hidden=!on})}
+document.querySelectorAll('.vt').forEach(function(b){b.addEventListener('click',function(){setV(b.getAttribute('data-v'))})});
+function setN(n){cur=+n;closeD();setV(n);var h='',k;for(k=0;k<2;k++)F[cur].forEach(function(f,i){h+=card(f,i,k)});trk.innerHTML=h;pos=0;board.scrollLeft=0}
 trk.addEventListener('click',function(e){if(dragged){dragged=false;return}var c=e.target.closest('.fc');if(c)openD(+c.getAttribute('data-i'))});
 var dn=false,sx=0,sl=0;
 board.addEventListener('pointerdown',function(e){hold=1;if(e.pointerType==='mouse'){dn=true;sx=e.clientX;sl=board.scrollLeft;dragged=false}});
