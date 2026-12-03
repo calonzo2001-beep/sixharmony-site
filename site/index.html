@@ -177,6 +177,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-betwee
 .two b{display:block;font-size:20px;font-weight:500;margin-bottom:8px}.two p{margin:0;color:var(--mut)}
 .mathx{margin-top:22px;color:#B4B3AE;font-size:15px;max-width:860px}
 .mathx small{display:block;color:var(--dim);font-size:12.5px;margin-top:8px}
+.vid{margin-top:40px;border:1px solid var(--line);background:#000;aspect-ratio:16/9;max-width:100%}.vid video{width:100%;height:100%;display:block}.vidn{margin:14px 0 0;color:var(--dim);font-size:13px}
 .rv{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}.rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
 @media(max-width:760px){.nav a.l{display:none}.strip a{padding:22px 12px}.rule{grid-template-columns:1fr;gap:8px}.hero{align-items:flex-end;padding-block:46vh 60px;min-height:0}.bar{display:flex}footer{padding-bottom:110px}}
@@ -202,6 +203,10 @@ footer .w{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-betwee
 <p class="note mono rv">Swipe or drag the board. Select a card to open it. All screens show sample data.</p>
 <div class="detail" id="detail" hidden></div>
 </div></section>
+
+<section id="watch"><div class="w"><div class="eyebrow mono rv">See what we build</div><h2 class="rv">Two minutes, every service. <span>What each one does, and why it pays.</span></h2>
+<div class="vid rv"><video controls playsinline preload="none" poster="media/six-harmony-services-poster.jpg"><source src="media/six-harmony-services.mp4" type="video/mp4"></video></div>
+<p class="vidn mono rv">All screens show sample data.</p></div></section>
 
 <section id="how"><div class="w"><div class="eyebrow mono rv">How it works</div><h2 class="rv">Two calls. Then a number. <span>You decide with everything in front of you.</span></h2>
 <div class="two rv"><div class="call"><span class="k mono">Call 1 · 20 minutes</span><h3>Find the money</h3><p>We walk through how calls, leads, and jobs move through your business today.</p><ul><li>Where calls and leads are being missed.</li><li>What follow-up is not happening.</li><li>What you would want to see every morning.</li></ul></div>
