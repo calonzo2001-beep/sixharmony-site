@@ -182,6 +182,93 @@ footer .w{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-betwee
 .rv{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}.rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
 @media(max-width:760px){.nav a.l{display:none}.strip a{padding:22px 12px}.rule{grid-template-columns:1fr;gap:8px}.hero{align-items:flex-end;padding-block:46vh 60px;min-height:0}.bar{display:flex}footer{padding-bottom:110px}}
+.lx{--b:#E7E7E9;--t:#18181B;--m:#71717A;--s:#F7F7F8;--red:#DC2626;--rbg:#FEF2F2;--amb:#B45309;--abg:#FFFBEB;--grn:#15803D;--gbg:#F0FDF4;--blu:#2563EB;--bbg:#EFF6FF;--gold:#C9A227;
+ position:relative;background:#fff;color:var(--t);font:400 12.5px/1.45 Inter,"Helvetica Neue",Arial,system-ui,sans-serif;letter-spacing:0;border-radius:10px;overflow:hidden;box-shadow:0 30px 80px -20px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.08);text-align:left}
+.lx *{box-sizing:border-box}
+.lx .chr{display:flex;align-items:center;gap:10px;height:34px;padding:0 12px;background:#EDEDEF;border-bottom:1px solid var(--b)}
+.lx .chr i{width:10px;height:10px;border-radius:50%;background:#D4D4D8;display:block}.lx .chr i:nth-child(1){background:#FF5F57}.lx .chr i:nth-child(2){background:#FEBC2E}.lx .chr i:nth-child(3){background:#28C840}
+.lx .url{margin:0 auto;background:#fff;border:1px solid var(--b);border-radius:6px;padding:3px 14px;color:var(--m);font-size:11.5px;min-width:40%;text-align:center}
+.lx .smp{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--m)}
+.lx .bd{display:grid;grid-template-columns:186px minmax(0,1fr);min-height:560px}
+.lx nav{border-right:1px solid var(--b);background:var(--s);padding:12px 10px;display:flex;flex-direction:column;gap:1px}
+.lx .org{display:flex;align-items:center;gap:9px;padding:4px 6px 12px}.lx .org b{display:grid;place-items:center;width:26px;height:26px;border-radius:6px;background:#18181B;color:#fff;font-size:12px}
+.lx .org div{line-height:1.2}.lx .org strong{display:block;font-size:12.5px}.lx .org small{color:var(--m);font-size:11px}
+.lx .srch{border:1px solid var(--b);background:#fff;border-radius:6px;padding:5px 8px;color:var(--m);margin-bottom:10px;display:flex;justify-content:space-between}
+.lx nav h6{margin:10px 6px 3px;font-size:10.5px;font-weight:500;color:var(--m);letter-spacing:.02em}
+.lx nav a{display:flex;align-items:center;gap:8px;padding:5px 7px;border-radius:6px;color:#3F3F46;text-decoration:none;cursor:pointer}
+.lx nav a:before{content:"";width:12px;height:12px;border:1.5px solid #A1A1AA;border-radius:3px;flex:none}
+.lx nav a.on{background:#fff;color:var(--t);font-weight:500;box-shadow:0 0 0 1px var(--b)}.lx nav a.on:before{border-color:var(--t)}
+.lx nav a:hover{background:#fff}
+.lx nav .ct{margin-left:auto;font-size:10.5px;color:var(--red);font-weight:600}
+.lx main{padding:16px 20px 20px;min-width:0}
+.lx .hd{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:14px;gap:10px}
+.lx h4{margin:0;font-size:17px;font-weight:600;letter-spacing:-.01em}.lx .hd p{margin:2px 0 0;color:var(--m);font-size:12px}
+.lx .bt{border:1px solid var(--b);border-radius:6px;padding:5px 11px;background:#fff;font:500 12px Inter,system-ui,sans-serif;color:var(--t)}.lx .bt.k{background:#18181B;color:#fff;border-color:#18181B}
+.lx .kp{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.lx .kp div{border:1px solid var(--b);border-radius:8px;padding:10px 12px}
+.lx .kp small{display:block;color:var(--m);font-size:11.5px}.lx .kp b{display:block;font-size:20px;font-weight:600;margin:3px 0 1px;font-variant-numeric:tabular-nums}.lx .kp em{font-style:normal;font-size:11px;color:var(--m)}
+.lx .kp .up{color:var(--grn)}.lx .kp .lk b{color:var(--red)}
+.lx .cols{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:12px}
+.lx .pn{border:1px solid var(--b);border-radius:8px;overflow:hidden}
+.lx .ph{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border-bottom:1px solid var(--b)}
+.lx .ph strong{font-size:13px;font-weight:600}.lx .ph small{display:block;color:var(--m);font-size:11.5px;font-weight:400}
+.lx .li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 12px;border-bottom:1px solid #F1F1F3}
+.lx .li:last-child{border-bottom:0}.lx .li strong{display:block;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.lx .li span.d{display:block;color:var(--m);font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lx .li .go{color:var(--m);font-size:11.5px;white-space:nowrap}.lx .li .go:after{content:" ›"}
+.lx .pl{display:inline-flex;align-items:center;gap:5px;border-radius:999px;padding:1px 8px;font-size:11px;font-weight:500;white-space:nowrap}
+.lx .pl:before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.lx .r{color:var(--red);background:var(--rbg)}.lx .a{color:var(--amb);background:var(--abg)}.lx .g{color:var(--grn);background:var(--gbg)}.lx .u{color:var(--blu);background:var(--bbg)}.lx .n{color:var(--m);background:#F4F4F5}
+.lx .ag{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--b)}
+.lx .ag div{padding:10px 12px}.lx .ag small{color:var(--m);font-size:11px;display:block}.lx .ag b{font-size:17px;font-weight:600;font-variant-numeric:tabular-nums}
+.lx .lg{padding:4px 12px 8px}.lx .lg div{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid #F1F1F3}.lx .lg div:last-child{border-bottom:0}
+.lx .lg p{margin:0}.lx .lg p small{display:block;color:var(--m);font-size:11px}.lx .lg b{font-weight:500;white-space:nowrap;font-variant-numeric:tabular-nums}
+/* tracking overlay */
+.lx .tk{position:absolute;border:1.5px solid #18181B;pointer-events:none;opacity:0}
+.lx .tk span{position:absolute;right:-1.5px;top:-21px;background:#18181B;color:#fff;font:600 10px/1 "JetBrains Mono",ui-monospace,Menlo,monospace;letter-spacing:.06em;padding:5px 7px;white-space:nowrap}
+.lx .tk:before,.lx .tk:after{content:"";position:absolute;width:9px;height:9px;border-color:#18181B;border-style:solid}
+.lx .tk:before{right:-6px;bottom:-6px;border-width:0 2px 2px 0}.lx .tk:after{left:-6px;bottom:-6px;border-width:0 0 2px 2px}
+.lx svg.ln{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.lx svg.ln path{fill:none;stroke:#18181B;stroke-width:1.3;stroke-dasharray:600;stroke-dashoffset:600}
+.lx .zm{position:absolute;width:250px;background:#fff;border:1.5px solid #18181B;box-shadow:0 18px 40px -12px rgba(0,0,0,.35);padding:12px;opacity:0;transform:scale(.92);transform-origin:left top}
+.lx .zm h5{margin:0 0 6px;font:600 10px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.08em;color:var(--m);text-transform:uppercase}
+.lx .zm p{margin:0 0 8px;font-size:12px}.lx .zm .rw{display:flex;justify-content:space-between;border-top:1px solid #F1F1F3;padding:5px 0}.lx .zm .rw b{font-variant-numeric:tabular-nums}
+.lx .zm .ac{display:flex;gap:6px;margin-top:8px}
+/* animation */
+.lx.go .lxa{animation:lxIn .5s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*70ms + 150ms)}
+.lx.go .tk{animation:lxTk .5s ease both 1.9s}.lx.go svg.ln path{animation:lxLn .7s ease both 2.4s}.lx.go .zm{animation:lxZm .45s ease both 3s}
+@keyframes lxIn{from{opacity:0;transform:translateY(6px)}}
+@keyframes lxTk{0%{opacity:0;transform:scale(1.25)}60%{opacity:1}100%{opacity:1;transform:none}}
+@keyframes lxLn{to{stroke-dashoffset:0}}
+@keyframes lxZm{to{opacity:1;transform:none}}
+.lx.done .lxa{animation:none}.lx.done .tk,.lx.done .zm{opacity:1;transform:none;animation:none}.lx.done svg.ln path{stroke-dashoffset:0;animation:none}
+@media (prefers-reduced-motion:reduce){.lx .lxa,.lx .tk,.lx .zm,.lx svg.ln path{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}}
+@media(max-width:820px){.lx .bd{grid-template-columns:1fr}.lx nav{display:none}.lx .kp{grid-template-columns:repeat(2,1fr)}.lx .kp div:nth-child(n+5){display:none}.lx .cols{grid-template-columns:1fr}.lx .zm,.lx svg.ln{display:none}}
+/* mini cards */
+.mc{background:#fff;color:#18181B;border-radius:8px;height:188px;overflow:hidden;font:400 11.5px/1.4 Inter,system-ui,sans-serif;display:flex;flex-direction:column;box-shadow:0 0 0 1px rgba(255,255,255,.06);position:relative;text-align:left}
+.mc .mh{display:flex;justify-content:space-between;align-items:center;padding:8px 11px;border-bottom:1px solid #E7E7E9}
+.mc .mh strong{font-size:12px;font-weight:600}.mc .mh span{font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#71717A}
+.mc .mr{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 11px;border-bottom:1px solid #F1F1F3}
+.mc .mr b{font-weight:500}.mc .mr small{color:#71717A}
+.mc .pl{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:1px 7px;font-size:10.5px;font-weight:500;white-space:nowrap}.mc .pl:before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor}
+.mc .r{color:#DC2626;background:#FEF2F2}.mc .a{color:#B45309;background:#FFFBEB}.mc .g{color:#15803D;background:#F0FDF4}.mc .u{color:#2563EB;background:#EFF6FF}
+.mc .mf{margin-top:auto;padding:7px 11px;background:#F7F7F8;color:#71717A;font-size:11px;display:flex;justify-content:space-between}
+.mc .wv{display:flex;align-items:center;gap:2px;height:30px;padding:0 11px;margin:8px 0 2px}.mc .wv i{flex:1;background:#18181B;border-radius:2px;display:block;animation:wv 1.1s ease-in-out infinite alternate}
+@keyframes wv{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+.mc .tg{width:26px;height:15px;border-radius:999px;background:#18181B;position:relative;flex:none}.mc .tg:after{content:"";position:absolute;right:2px;top:2px;width:11px;height:11px;border-radius:50%;background:#fff}
+.mc .ty{padding:7px 11px;color:#3F3F46}.mc .ty b{font-weight:600;color:#18181B}
+
+.lx button{cursor:default}
+.mc .mb{display:flex;flex-direction:column;min-height:0}
+.mc .mr strong{font-weight:600;font-variant-numeric:tabular-nums}
+.mc .mr b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mc .wave{height:34px;gap:2px;padding:0 11px;margin:10px 0 4px}.mc .wave i{width:auto;flex:1;background:#18181B;border-radius:2px}
+.mc .msg{border:1px solid #E7E7E9;background:#fff;color:#18181B;border-radius:12px;margin:9px 11px 0;padding:7px 10px;max-width:82%;font:400 12.5px/1.4 Inter,system-ui,sans-serif}
+.mc .msg.me{align-self:flex-end;background:#18181B;color:#fff;border-color:#18181B}
+.mc .bars{padding:10px 11px 4px;gap:9px}.mc .bars div{grid-template-columns:70px minmax(0,1fr) 34px;font-size:11px}.mc .bars u{background:#2563EB;height:9px;border-radius:2px}.mc .bars div:last-child u{background:#C9A227}.mc .bars span:last-child{color:#71717A}
+.mc .mf span:only-child{color:#3F3F46}
+.fc .mc{margin-bottom:18px;pointer-events:none}
+.detail .mc{height:300px;font-size:13px}.detail .mc .mh strong{font-size:14px}.detail .mc .mr{padding:9px 14px}.detail .mc .msg{font-size:14px}.detail .mc .wave{height:48px}
+.detail .lx{margin:0}
 </style>
 <canvas id="gl" aria-hidden="true"></canvas>
 <div class="page">
@@ -266,22 +353,75 @@ function pick(n){if(window.__setN)window.__setN(n);[].forEach.call(document.quer
 [].forEach.call(document.querySelectorAll('.strip a'),function(a){a.addEventListener('click',function(){pick(a.getAttribute('data-n'))})});
 
 var W8=[6,12,20,9,24,14,7,18,26,11,5,16,22,8,13,25,10,6,19,12,7,15,9,4],wave='<div class="wave">';for(var wi=0;wi<W8.length;wi++)wave+='<i style="height:'+W8[wi]+'px;animation-delay:-'+(wi*137%1100)+'ms"></i>';wave+='</div>';
-function sh(h,tag,body,ft){return '<div class="shot" aria-hidden="true"><div class="hd"><span>'+h+'</span><span>'+tag+'</span></div>'+body+'<div class="ft an a4">'+ft+'</div></div>'}
-function rw(a,b,k,c){return '<div class="r an a'+k+'"><span'+(c===2?' class="w1"':'')+'>'+a+'</span><span'+(c===1?' class="g"':'')+'>'+(b||'')+'</span></div>'}
+function sh(h,tag,body,ft){return '<div class="mc" aria-hidden="true"><div class="mh"><strong>'+h+'</strong><span>'+tag+'</span></div><div class="mb">'+body+'</div><div class="mf an a4"><span>'+ft+'</span></div></div>'}
+function pv(b){if(!b)return '';var t=String(b).replace(/<[^>]+>/g,'');if(/^[\$0-9]/.test(t))return '<strong>'+t+'</strong>';var c=/done|delivered|booked|in stock|approved|cleared|healthy|won/i.test(t)?'g':/unbilled|overdue|blocked|lapse/i.test(t)?'r':/due|low|transfer|waiting|left|review/i.test(t)?'a':'u';return '<span class="pl '+c+'">'+t+'</span>'}
+function rw(a,b,k,c){return '<div class="mr an a'+k+'"><b>'+a+'</b>'+pv(b)+'</div>'}
 function br(a,w,v,k){return '<div><span>'+a+'</span><u style="width:'+w+'%;animation-delay:'+(k*.25)+'s"></u><span>'+v+'</span></div>'}
-var crmI='<div class="crm" role="img" aria-label="Sample contractor CRM screen: one job with its stages, permits, tool list, and an AI drafted change order waiting for approval."><div class="top"><i></i><i></i><i></i><b>Kestrel Mechanical</b><em>Sample data</em></div><div class="bd"><nav><span>Today</span><span class="on">Jobs</span><span>Customers</span><span>Quotes</span><span>Tool list</span><span>Permits</span><span>Reports</span></nav><div class="mn"><div class="jh"><b>Furnace reline, Unit 2</b><span>Job 26-014 · Dec 1 to Dec 19 · 15 crew</span></div><div class="stg"><div class="d">Mobilize<small>Dec 1</small></div><div class="d">Tear out<small>Dec 4</small></div><div class="c">Install<small>Day 6 of 9</small></div><div>Inspection<small>Dec 16</small></div><div>Closeout<small>Dec 19</small></div></div><div class="cols"><div class="col"><h4>Permits and training</h4><div class="r"><span>Hot work</span><span>To Dec 12</span></div><div class="r"><span>Confined space</span><span class="g">3 days left</span></div><div class="r"><span>Site orientation</span><span>14 of 15</span></div></div><div class="col"><h4>Tool list</h4><div class="r"><span>Welders</span><span>6 of 6</span></div><div class="r"><span>Chain hoists</span><span class="g">4 of 5 · 1 damaged</span></div><div class="r"><span>Scaffold rental</span><span>Back Dec 18</span></div></div><div class="col"><h4>AI draft · needs you</h4><div class="ai">Change order 3, written from the field notes and photos. $4,860.</div><div class="acts"><span>Approve</span><span>Edit</span></div></div></div></div></div></div>';
-var crmD='<div class="crm" role="img" aria-label="Sample supply yard screen: stock across two yards and an AI drafted quote waiting for the owner to approve."><div class="top"><i></i><i></i><i></i><b>Sample Supply Co.</b><em>Sample data</em></div><div class="bd"><nav><span>Today</span><span class="on">Inventory</span><span>Customers</span><span>Quotes</span><span>Orders</span><span>Deliveries</span><span>Reports</span></nav><div class="mn"><div class="jh"><b>Inventory</b><span>2 yards · counted today, 6:40 AM</span></div><div class="cols" style="margin-top:18px"><div class="col tbl" style="grid-column:span 2"><div class="r hd2"><span>Item</span><span>Yard 1</span><span>Yard 2</span><span>Status</span></div><div class="r"><span class="w1">Crushed limestone, 3/4 in.</span><span>182 tons</span><span>64 tons</span><span>In stock</span></div><div class="r"><span class="w1">Flagstone</span><span>41 pallets</span><span>6 pallets</span><span class="g">Low at Yard 2</span></div><div class="r"><span class="w1">River rock, 1 to 3 in.</span><span>0 tons</span><span>38 tons</span><span class="g">Transfer suggested</span></div><div class="r"><span class="w1">Decomposed granite</span><span>96 tons</span><span>71 tons</span><span>In stock</span></div></div><div class="col"><h4>AI draft · needs you</h4><div class="ai">Quote 1184 for 14 tons delivered, written from the call at your rates. $1,960.</div><div class="acts"><span>Approve</span><span>Edit</span></div></div></div></div></div></div>';
+var LX=(function(){
+function pl(c,t){return '<span class="pl '+c+'">'+t+'</span>'}
+function nav(org,sub,groups,on){var h='<nav><div class="org"><b>'+org[0]+'</b><div><strong>'+org+'</strong><small>'+sub+'</small></div></div><div class="srch">Search<span>⌘K</span></div>';
+ groups.forEach(function(g){if(g[0])h+='<h6>'+g[0]+'</h6>';g[1].forEach(function(x){var c=x.split('|');h+='<a'+(c[0]===on?' class="on"':'')+'>'+c[0]+(c[1]?'<span class="ct">'+c[1]+'</span>':'')+'</a>'})});return h+'</nav>'}
+function app(o){var i=0;function an(){return ' class="lxa" style="--i:'+(i++)+'"'}
+ var k='<div class="kp">'+o.kp.map(function(x){return '<div'+(x[3]?' class="lxa lk"':' class="lxa"')+' style="--i:'+(i++)+'"><small>'+x[0]+'</small><b>'+x[1]+'</b><em>'+x[2]+'</em></div>'}).join('')+'</div>';
+ var na='<div class="pn"><div class="ph"><div><strong>Needs attention</strong><small>'+o.naSub+'</small></div><button class="bt">View all</button></div>'+o.na.map(function(x,j){return '<div class="li lxa"'+(j===o.lock?' data-lock':'')+' style="--i:'+(i++)+'">'+pl(x[0],x[1])+'<div><strong>'+x[2]+'</strong><span class="d">'+x[3]+'</span></div><span class="go">'+x[4]+'</span></div>'}).join('')+'</div>';
+ var ag='<div class="pn"><div class="ph"><div><strong>Back-office agent this week</strong><small>Work nobody on staff had to do</small></div><button class="bt">Open</button></div><div class="ag">'+o.ag.map(function(x){return '<div><small>'+x[0]+'</small><b>'+x[1]+'</b></div>'}).join('')+'</div><div class="lg">'+o.lg.map(function(x){return '<div class="lxa" style="--i:'+(i++)+'"><p>'+x[0]+'<small>'+x[1]+'</small></p><b>'+x[2]+'</b></div>'}).join('')+'</div></div>';
+ return '<div class="lx" data-lx><div class="chr"><i></i><i></i><i></i><span class="url">'+o.url+'</span><span class="smp">Sample data</span></div><div class="bd">'+nav(o.org,o.sub,o.nav,'Overview')+'<main><div class="hd"><div><h4>Overview</h4><p>'+o.date+'</p></div><button class="bt k">'+o.cta+'</button></div>'+k+'<div class="cols">'+na+ag+'</div></main></div>'
+ +'<div class="tk"><span>'+o.tag+'</span></div><svg class="ln"><path d=""/></svg><div class="zm">'+o.zm+'</div></div>'}
+function place(root){var row=root.querySelector('[data-lock]');if(!row)return;var R=root.getBoundingClientRect(),r=row.getBoundingClientRect();
+ var tk=root.querySelector('.tk'),zm=root.querySelector('.zm'),p=root.querySelector('svg.ln path');
+ var x=r.left-R.left+4,y=r.top-R.top+2,w=r.width-8,h=r.height-4;
+ tk.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px';
+ var zx=Math.min(R.width-266,x+w*.58),zy=y+h+46;zm.style.left=zx+'px';zm.style.top=zy+'px';
+ p.setAttribute('d','M'+(x+w*.42)+' '+(y+h)+' L'+(x+w*.42)+' '+(zy+18)+' L'+zx+' '+(zy+18))}
+function arm(root,instant){place(root);addEventListener('resize',function(){place(root)});
+ if(instant){root.classList.add('done');return}
+ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){root.classList.add('go');io.disconnect()}},{threshold:0,rootMargin:'0px 0px -25% 0px'});io.observe(root)}else root.classList.add('go')}
+return {app:app,arm:arm,pl:pl};
+})();
+
+var IND={url:'kestrel.sixharmony.app/overview',org:'Kestrel Mechanical',sub:'All job sites',date:'Tue, Dec 9 · 3 plants, 27 open jobs',cta:'+ New job',
+ nav:[['',['Overview','Jobs','Schedule|1','Crew & training|3','Subcontractors|1','Tool list','Change orders|1']],['Growth',['Leads','Bids','AI receptionist','Campaigns','Reviews','Reports']],['Automation',['Back-office agent']]],
+ kp:[['Open jobs','27','+3 this week'],['Billed this month','$612,400','<span class="up">+11%</span> vs Nov'],['Unbilled extra work','$18,240','4 change orders waiting',1],['Margin, running jobs','23.7%','target 22%'],['Bids out','9','$1.4M total']],
+ naSub:'8 items, 3 urgent',lock:0,
+ na:[['r','Urgent','Change order 3 not billed · Furnace reline, Unit 2','Drafted from field notes and 6 photos · $4,860','Change orders'],
+  ['r','Urgent','Apex Electric insurance lapsed','Blocked at the gate Monday unless renewed','Subs'],
+  ['r','Urgent','Tear-out ran 1 day long','Install, inspection and closeout moved · PM alerted 7:42 AM','Schedule'],
+  ['a','Review','Ridge Scaffold invoice $1,240 over PO 8820','Flagged before payment','Billing'],
+  ['a','Soon','3 confined space cards expire in 3 days','Hernandez, Price, Okafor','Crew'],
+  ['n','Info','Chain hoist damaged on Job 26-014','Replace before Plant 4 mobilizes','Tool list'],
+  ['u','New','4 after-hours calls, 2 walkthroughs booked','AI receptionist, 9 PM to 6 AM','Leads']],
+ ag:[['Tasks done','214'],['Hours saved','38'],['Billed from COs','$9,720']],
+ lg:[['Drafted change order 3 from field notes','Dec 9, 4:12 PM','$4,860'],['Flagged Ridge Scaffold invoice over PO','Dec 9, 11:30 AM','$1,240'],['Moved inspection after tear-out delay','Dec 8, 7:42 AM','Dec 17'],['Booked boiler retrofit walkthrough','Dec 8, 2:14 AM','Lead'],['Drafted Plant 4 bid from 3 past jobs','Dec 7, 3:05 PM','$162,700']],
+ tag:'LEAK FOUND · $4,860 UNBILLED',
+ zm:'<h5>Change order 3 · AI draft</h5><p>Replace 40 ft of damaged refractory anchor. Written from today\'s field notes and 6 photos.</p><div class="rw"><span>Labor, 2 crew × 6 hrs</span><b>$1,380</b></div><div class="rw"><span>Materials</span><b>$3,480</b></div><div class="rw"><span>Total</span><b>$4,860</b></div><div class="ac"><button class="bt k">Approve and bill</button><button class="bt">Edit</button></div>'};
+var DIST={url:'samplesupply.sixharmony.app/overview',org:'Sample Supply Co.',sub:'Yard 1 and Yard 2',date:'Tue, Dec 9 · 2 yards, 41 open orders',cta:'+ New quote',
+ nav:[['',['Overview','Inventory|2','Orders','Deliveries|1','Customers','Quotes|7','Purchasing']],['Growth',['Leads','AI receptionist','Follow-ups','Campaigns','Reviews','Reports']],['Automation',['Back-office agent']]],
+ kp:[['Orders today','38','+6 vs last Tue'],['Sales this month','$284,900','<span class="up">+9%</span> vs Nov'],['Quotes gone quiet','$23,480','7 with no follow-up',1],['Stock on hand','$1.12M','2 yards'],['Deliveries today','14','12 on time']],
+ naSub:'7 items, 3 urgent',lock:0,
+ na:[['r','Urgent','7 quotes with no follow-up · $23,480','Oldest sent 6 days ago · follow-up texts drafted','Quotes'],
+  ['r','Urgent','Flagstone running out at Yard 2','About 4 days left at this pace · reorder drafted','Inventory'],
+  ['r','Urgent','Truck 3 running 40 min late','2 customers texted the new arrival time','Deliveries'],
+  ['a','Review','Vendor invoice $860 over PO 4471','Rio Stone, pavers · flagged before payment','Purchasing'],
+  ['a','Soon','12 contractors due to reorder this week','Based on how often each one buys','Follow-ups'],
+  ['n','Info','Gray pavers unsold for 90 days','$6,200 tied up · move to Yard 1 or discount','Inventory'],
+  ['u','New','9 calls before 7 AM, 3 quotes started','AI receptionist answered from live stock','Leads']],
+ ag:[['Tasks done','188'],['Hours saved','31'],['Won from follow-ups','$14,350']],
+ lg:[['Texted follow-up on quote 1184','Dec 9, 3:00 PM','$1,960'],['Drafted flagstone reorder for Yard 2','Dec 9, 10:20 AM','6 pallets'],['Sent delivery photo, order 3312','Dec 9, 9:02 AM','Delivered'],['Flagged Rio Stone invoice over PO','Dec 8, 4:45 PM','$860'],['Reminded Ana Ruiz to reorder granite','Dec 8, 11:00 AM','Reorder']],
+ tag:'LEAK FOUND · $23,480 IN QUIET QUOTES',
+ zm:'<h5>Quote follow-ups · AI drafts</h5><p>7 quotes went quiet. A text is drafted for each, at the price you quoted.</p><div class="rw"><span>Quote 1184 · 14 t limestone</span><b>$1,960</b></div><div class="rw"><span>Quote 1179 · 8 pallets flagstone</span><b>$3,120</b></div><div class="rw"><span>5 more quotes</span><b>$18,400</b></div><div class="ac"><button class="bt k">Send all 7</button><button class="bt">Review</button></div>'};
+
+var crmI=LX.app(IND),crmD=LX.app(DIST);
 var rev={t:'Review funnel',p:'Every customer is asked for a review after the work is done. Every one, every time.',s:sh('After the job','Sample',rw('Job closed','Done',1)+rw('Review asked by text','Done',2)+rw('Reminder, day 3','Done',3),'Asked: 42 of 42 customers'),l:['Every customer gets the same request. No one is filtered out.','One reminder if they do not answer, then it stops.','New reviews show up in your morning report.']};
 var seo={t:'Search and AI visibility',p:'Pages built so Google and AI assistants can find you and quote you accurately.',l:['Service and location pages written from what you really do.','Your hours, services, and service area stated the same way everywhere.','We do not promise rankings. We make you easy to find and easy to quote.']};
 var F=[[
-{t:'Custom CRM',p:'Every customer, job, and quote in one place, with an AI assistant that drafts and a person who approves.',s:sh('Jobs','Sample',rw('Furnace reline','In progress',1,2)+rw('Chiller install','Quote sent',2,2)+rw('Duct repair','<span class="g">Invoice due</span>',3,2),'3 of 27 open jobs'),big:crmI,l:['Every job holds its documents, permits, roster, photos, and notes.','Tool lists with damage reports, photo and scan upload, and notes by voice.','The AI drafts change orders and quotes. A person approves every one.']},
+{t:'Custom CRM',p:'Every customer, job, and quote in one place, with an AI assistant that drafts and a person who approves.',s:sh('Jobs','Sample',rw('Furnace reline, Unit 2','Day 6 of 9',1)+rw('Chiller install','Quote sent',2)+rw('Duct repair, Bldg C','CO unbilled',3)+rw('Boiler retrofit','Booked',3),'27 open jobs · margin 23.7%'),big:crmI,l:['Every job holds its documents, permits, roster, photos, and notes.','Tool lists with damage reports, photo and scan upload, and notes by voice.','The AI drafts change orders and quotes. A person approves every one.']},
 {v:'industrial',t:'AI voice receptionist',p:'Answers every call, day and night, in English and Spanish. Takes the details and alerts the right person.',s:sh('Incoming · 2:14 AM','Sample',wave+rw('Boiler down, needs a tech tonight','',2),'→ On-call supervisor alerted, 2:15 AM'),l:['Answers after hours and during a shutdown, when calls get missed.','Asks the questions your team needs to start the job.','Texts the on-call person. It never quotes a price.']},
 {t:'Website chat',p:'Answers questions, starts requests and quotes, and hands off to your team when a person is needed.',s:sh('Website chat','Sample','<div class="msg me an a1">Can you get a crew out for a shutdown next week?</div><div class="msg an a2">Yes. Which plant, and what dates?</div>','→ Request started'),l:['Answers from what you approve, and nothing else.','Collects the plant, dates, and scope before your team calls back.','Hands off to a person when the question needs one.']},
 rev,
 Object.assign({},seo,{s:sh('Asked to an AI','Illustration','<div class="msg me an a1">Who does refractory repair near San Antonio?</div>'+rw('Answer cites your services page','',2),'→ Services and hours, stated correctly')}),
 {t:'Reports',p:'See where calls, leads, and revenue come from, and what was won from follow-ups.',s:sh('Leads this month','Sample','<div class="bars">'+br('Calls',92,46,0)+br('Website',54,27,1)+br('Referral',30,15,2)+br('Follow-up',22,11,3)+'</div>','11 jobs won from follow-ups'),l:['One morning view of calls, leads, quotes, and open invoices.','See which follow-ups turned into jobs.','Built around the numbers you already watch.']}
 ],[
-{t:'Inventory and CRM',p:'Stock, customers, and quotes in one system, across every yard you run.',s:sh('Inventory · 2 yards','Sample',rw('Crushed limestone','182 tons',1,2)+rw('Flagstone','<span class="g">Low at Yard 2</span>',2,2)+rw('River rock','<span class="g">Transfer suggested</span>',3,2),'Counted today, 6:40 AM'),big:crmD,l:['Stock counts for every yard, so nobody has to walk out and check.','Each customer shows their quotes, orders, and deliveries.','Low stock and transfer suggestions before you run out.']},
+{t:'Inventory and CRM',p:'Stock, customers, and quotes in one system, across every yard you run.',s:sh('Inventory · 2 yards','Sample',rw('Crushed limestone','In stock',1)+rw('Flagstone','Low at Yard 2',2)+rw('River rock','Transfer suggested',3)+rw('Gray pavers','Slow · 90 days',3),'Counted today, 6:40 AM'),big:crmD,l:['Stock counts for every yard, so nobody has to walk out and check.','Each customer shows their quotes, orders, and deliveries.','Low stock and transfer suggestions before you run out.']},
 {t:'AI-drafted quotes',p:'The AI writes the quote at the prices you set. You approve it, and then it goes out.',s:sh('Quote 1184','Sample',rw('14 tons at your rate','$1,792',1)+rw('Delivery','$168',2)+rw('Total','$1,960',3,2),'Waiting for owner approval'),l:['You set the rates and the markup. The AI never sets a price.','You get an alert, and nothing is sent until you approve.','Quotes stop waiting on a free hour in your day.']},
 {v:'distribution',t:'AI voice receptionist',p:'Answers stock, hours, and delivery questions in English and Spanish, and passes real orders to the counter.',s:sh('Incoming · 7:02 AM','Sample',wave+rw('Asks about flagstone and delivery','',2),'→ Answered from live stock, quote request sent'),l:['Answers the same questions your counter hears all day.','Reads from live stock, so the answer is current.','English and Spanish on the same line.']},
 {t:'Order and delivery updates',p:'Customers get a text at each step, so they stop calling to ask where the truck is.',s:sh('Order 3312','Sample',rw('Loaded, 8:10 AM','Done',1)+rw('Driver on the way','Text sent',2)+rw('Delivered, photo saved','Done',3),'Customer updated at each step'),l:['A text when the order is loaded, on the way, and delivered.','A delivery photo saved to the order.','Fewer calls to the counter asking for status.']},
@@ -289,14 +429,14 @@ rev,
 Object.assign({},seo,{s:sh('Asked to an AI','Illustration','<div class="msg me an a1">Where can I buy flagstone near me?</div>'+rw('Answer cites your products page','',2),'→ Products and hours, stated correctly')}),
 {t:'Reports',p:'See what sells, what sits, and what needs to be reordered.',s:sh('This month, by item','Sample','<div class="bars">'+br('Limestone',92,'182',0)+br('Granite',60,'118',1)+br('Flagstone',34,'67',2)+br('Slow stock',12,'4',3)+'</div>','2 items due for reorder'),l:['Top sellers and slow stock by yard.','Quotes sent, approved, and won.','Reorder alerts based on what you really move.']}
 ]];
-/* Live voice demos: paste each Lumina embed URL here to show it inside the receptionist card. Empty = hidden. */
+/* Live voice demos: paste each Lumina embed link (https://...) or its full embed code here. It shows inside that niche's receptionist card. Empty = hidden. */
 var VOICE={industrial:'',distribution:''};
 var board=document.getElementById('board'),trk=document.getElementById('trk'),det=document.getElementById('detail'),cur=0,open=-1,pos=0,hold=0,seen=false,dragged=false;
 function card(f,i,dup){return '<button type="button" class="fc" data-i="'+i+'"'+(dup?' tabindex="-1" aria-hidden="true"':'')+'>'+f.s+'<span class="n mono"><span>'+(i<9?'0':'')+(i+1)+'</span><b>Open +</b></span><h3>'+f.t+'</h3><p>'+f.p+'</p></button>'}
 function closeD(){open=-1;det.hidden=true;det.innerHTML='';[].forEach.call(trk.children,function(c){c.classList.remove('on')})}
 function openD(i){if(open===i){closeD();return}open=i;var f=F[cur][i],li='';f.l.forEach(function(x){li+='<li>'+x+'</li>'});
- det.className='detail'+(f.big?' wide':'');det.innerHTML='<div class="dv">'+(f.big||f.s)+'</div><div class="dt"><h3>'+f.t+'</h3><p>'+f.p+'</p><ul>'+li+'</ul>'+(f.v&&VOICE[f.v]?'<div class="ve"><p class="mono">Live demo: talk to it</p><iframe src="'+VOICE[f.v]+'" title="AI voice receptionist demo" allow="microphone; autoplay" loading="lazy"></iframe></div>':'')+'<div class="row"><a class="btn" href="#contact">Book a 20-minute call</a><button type="button" class="x">Close</button></div></div>';
- det.hidden=false;det.querySelector('.x').addEventListener('click',closeD);
+ det.className='detail'+(f.big?' wide':'');det.innerHTML='<div class="dv">'+(f.big||f.s)+'</div><div class="dt"><h3>'+f.t+'</h3><p>'+f.p+'</p><ul>'+li+'</ul>'+(f.v&&VOICE[f.v]?'<div class="ve"><p class="mono">Live demo: talk to it</p>'+(/^https:\/\//.test(VOICE[f.v])?'<iframe src="'+VOICE[f.v]+'" title="AI voice receptionist demo" allow="microphone; autoplay" loading="lazy"></iframe>':'<div class="vs"></div>')+'</div>':'')+'<div class="row"><a class="btn" href="#contact">Book a 20-minute call</a><button type="button" class="x">Close</button></div></div>';
+ det.hidden=false;det.querySelector('.x').addEventListener('click',closeD);var lx=det.querySelector('[data-lx]');if(lx)LX.arm(lx,reduce);var vs=det.querySelector('.vs');if(vs){vs.innerHTML=VOICE[f.v];[].forEach.call(vs.querySelectorAll('script'),function(o){var n=document.createElement('script');[].forEach.call(o.attributes,function(a){n.setAttribute(a.name,a.value)});n.text=o.text;o.replaceWith(n)})}
  var sel=null;[].forEach.call(trk.children,function(c){var on=+c.getAttribute('data-i')===i;c.classList.toggle('on',on);if(on&&!sel&&c.offsetLeft>=board.scrollLeft-40)sel=c});if(sel){pos=Math.max(0,sel.offsetLeft-Math.min(60,board.clientWidth*.08));board.scrollLeft=pos}
  var r=det.getBoundingClientRect();if(r.top>innerHeight*.72)scrollBy({top:r.top-innerHeight*.45,behavior:reduce?'auto':'smooth'})}
 function setV(n){document.querySelectorAll('.vt').forEach(function(b){b.classList.toggle('on',+b.getAttribute('data-v')===+n)});document.querySelectorAll('.vid[data-v]').forEach(function(d){var on=+d.getAttribute('data-v')===+n;if(!on){var v=d.querySelector('video');if(v)v.pause()}d.hidden=!on})}
