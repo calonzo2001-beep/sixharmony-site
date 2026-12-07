@@ -2,6 +2,7 @@
 /ai-receptionist-eye-care.html            /              301!
 /ai-back-office-industrial-services.html  /#niches       301!
 /ai-front-desk-gyms.html                  /              301!
+/eye-care-audit.html                      /audit.html    301!
 /demos.html        /#build       301!
 /about.html        /#network     301!
 /eye-care          /             301
@@ -11,7 +12,7 @@
 /industrial        /#niches      301
 /gyms              /             301
 /gyms.html         /             301
-/demo             https://sixharmony.luminasales.io/eye-care-demo        302
+/demo             https://sixharmony.luminasales.io/industrial-services  302
 /eye-care-demo    https://sixharmony.luminasales.io/eye-care-demo        302
 /industrial-demo  https://sixharmony.luminasales.io/industrial-services  302
 /book             https://cal.com/sixharmony/leak-map-call                302
